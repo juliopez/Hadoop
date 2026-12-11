@@ -42,7 +42,7 @@ El recorrido que realizaremos es:
 
 <p align="center">
   <img
-    src="./images/semana_04/IMG_03.png"
+    src="../images/semana_04/IMG_03.png"
     alt="Portada del libro Fundamentos de Big Data"
     width="700">
 </p>

@@ -12,7 +12,7 @@ El recorrido general será:
 
 <p align="center">
   <img
-    src="./images/semana_04/IMG_04.png"
+    src="../images/semana_04/IMG_04.png"
     alt="Portada del libro Fundamentos de Big Data"
     width="700">
 </p>
@@ -734,7 +734,7 @@ Cuando tenga dudas, piense en las **fronteras**:
 
 <p align="center">
   <img
-    src="./images/semana_04/IMG_05.png"
+    src="../images/semana_04/IMG_05.png"
     alt="Portada del libro Fundamentos de Big Data"
     width="700">
 </p>

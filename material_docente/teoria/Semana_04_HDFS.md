@@ -192,7 +192,7 @@ Podemos representarlo así:
 
 <p align="center">
   <img
-    src="./images/semana_04/IMG_01.png"
+    src="../images/semana_04/IMG_01.png"
     alt="Portada del libro Fundamentos de Big Data"
     width="700">
 </p>
@@ -406,7 +406,7 @@ Antes de ejecutar cualquier comando, el estudiante debería ser capaz de explica
 
 <p align="center">
   <img
-    src="./images/semana_04/IMG_02.png"
+    src="../images/semana_04/IMG_02.png"
     alt="Portada del libro Fundamentos de Big Data"
     width="700">
 </p>
