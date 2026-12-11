@@ -46,7 +46,7 @@ Este enfoque corresponde al procesamiento por lotes, conocido habitualmente como
 
 Figura 1. Flujo de procesamiento batch conocido por los estudiantes
 
-<img src="kafka_figuras/figura_01.svg" alt="Figura 1: Flujo de procesamiento batch conocido por los estudiantes" width="760">
+<img src="../images/kafka/figura_01.svg" alt="Figura 1: Flujo de procesamiento batch conocido por los estudiantes" width="760">
 
 En este modelo, Spark puede leer el archivo, aplicar filtros, agrupar registros, calcular indicadores y almacenar los resultados nuevamente en HDFS, por ejemplo, utilizando Parquet.
 
@@ -131,7 +131,7 @@ Una arquitectura orientada a eventos introduce un componente intermediario que p
 
 Figura 2. Distribución de eventos hacia múltiples sistemas
 
-<img src="kafka_figuras/figura_02.svg" alt="Figura 2: Distribución de eventos hacia múltiples sistemas" width="760">
+<img src="../images/kafka/figura_02.svg" alt="Figura 2: Distribución de eventos hacia múltiples sistemas" width="760">
 
 Representación conceptual de una arquitectura orientada a eventos. La plataforma permite distribuir información a distintos consumidores.
 
@@ -230,7 +230,7 @@ La publicación de Kafka como software de código abierto permitió que diferent
 
 Figura 3. Principales hitos de la evolución de Apache Kafka
 
-<img src="kafka_figuras/figura_03.svg" alt="Figura 3: Principales hitos de la evolución de Apache Kafka" width="760">
+<img src="../images/kafka/figura_03.svg" alt="Figura 3: Principales hitos de la evolución de Apache Kafka" width="760">
 
 1. 2010 — Desarrollo en LinkedIn
 
@@ -272,7 +272,7 @@ En Kafka, los eventos se incorporan a un registro ordenado dentro de cada partic
 
 Figura 4. Registro de eventos y lectura mediante offsets
 
-<img src="kafka_figuras/figura_04.svg" alt="Figura 4: Registro de eventos y lectura mediante offsets" width="760">
+<img src="../images/kafka/figura_04.svg" alt="Figura 4: Registro de eventos y lectura mediante offsets" width="760">
 
 Esta característica permite que distintos consumidores procesen los mismos eventos de manera independiente.
 
@@ -419,7 +419,7 @@ Otros sistemas pueden entonces consumir esa información para diferentes propós
 
 Figura 5. Transmisión de un evento comercial
 
-<img src="kafka_figuras/figura_05.svg" alt="Figura 5: Transmisión de un evento comercial" width="760">
+<img src="../images/kafka/figura_05.svg" alt="Figura 5: Transmisión de un evento comercial" width="760">
 
 Un mismo evento puede ser utilizado por distintos sistemas, sin que el productor deba establecer una conexión específica con cada uno.
 
@@ -446,13 +446,13 @@ Si cada productor debe comunicarse directamente con cada consumidor, el número 
 
 Figura 6. Integración mediante conexiones directas
 
-<img src="kafka_figuras/figura_06.svg" alt="Figura 6: Integración mediante conexiones directas" width="760">
+<img src="../images/kafka/figura_06.svg" alt="Figura 6: Integración mediante conexiones directas" width="760">
 
 Ejemplo conceptual: múltiples integraciones punto a punto entre productores y consumidores.
 
 Figura 7. Integración mediante Apache Kafka
 
-<img src="kafka_figuras/figura_07.svg" alt="Figura 7: Integración mediante Apache Kafka" width="760">
+<img src="../images/kafka/figura_07.svg" alt="Figura 7: Integración mediante Apache Kafka" width="760">
 
 Los sistemas intercambian eventos mediante una plataforma común, reduciendo las dependencias directas.
 
@@ -564,7 +564,7 @@ La incorporación de Kafka permite extender esa arquitectura hacia el tratamient
 
 Figura 8. Ejemplo conceptual de integración con las tecnologías del curso
 
-<img src="kafka_figuras/figura_08.svg" alt="Figura 8: Ejemplo conceptual de integración con las tecnologías del curso" width="760">
+<img src="../images/kafka/figura_08.svg" alt="Figura 8: Ejemplo conceptual de integración con las tecnologías del curso" width="760">
 
 Esquema ilustrativo de integración. No implica que todas estas conexiones estén actualmente implementadas en el entorno Docker.
 
@@ -616,7 +616,7 @@ Kafka permite organizar esta comunicación mediante una arquitectura compuesta p
 
 Figura 9. Flujo básico de información en Apache Kafka
 
-<img src="kafka_figuras/figura_09.svg" alt="Figura 9: Flujo básico de información en Apache Kafka" width="760">
+<img src="../images/kafka/figura_09.svg" alt="Figura 9: Flujo básico de información en Apache Kafka" width="760">
 
 Esquema simplificado del intercambio de eventos. Kafka actúa como intermediario entre las aplicaciones productoras y consumidoras.
 
@@ -676,7 +676,7 @@ Su responsabilidad principal consiste en publicar correctamente el evento en el 
 
 Figura 10. Publicación de eventos por un productor
 
-<img src="kafka_figuras/figura_10.svg" alt="Figura 10: Publicación de eventos por un productor" width="760">
+<img src="../images/kafka/figura_10.svg" alt="Figura 10: Publicación de eventos por un productor" width="760">
 
 Un productor puede ser desarrollado utilizando diferentes lenguajes de programación, entre ellos Java, Python, Go o JavaScript.
 
@@ -746,7 +746,7 @@ Un clúster es un conjunto de servidores que colaboran para ofrecer un servicio 
 
 Figura 11. Representación conceptual de un clúster Kafka
 
-<img src="kafka_figuras/figura_11.svg" alt="Figura 11: Representación conceptual de un clúster Kafka" width="760">
+<img src="../images/kafka/figura_11.svg" alt="Figura 11: Representación conceptual de un clúster Kafka" width="760">
 
 Esquema ilustrativo de un clúster de tres brokers. La distribución real depende de las particiones, réplicas y configuración.
 
@@ -778,7 +778,7 @@ Todos ellos pueden utilizar eventos publicados en el mismo tópico, siempre que 
 
 Figura 12. Un tópico y múltiples aplicaciones consumidoras
 
-<img src="kafka_figuras/figura_12.svg" alt="Figura 12: Un tópico y múltiples aplicaciones consumidoras" width="760">
+<img src="../images/kafka/figura_12.svg" alt="Figura 12: Un tópico y múltiples aplicaciones consumidoras" width="760">
 
 Una característica relevante es que el consumidor mantiene una posición de lectura respecto de las particiones del tópico.
 
@@ -850,7 +850,7 @@ La primera actualiza un indicador comercial. La segunda conserva el registro par
 
 Figura 13. Recorrido de una transacción comercial
 
-<img src="kafka_figuras/figura_13.svg" alt="Figura 13: Recorrido de una transacción comercial" width="760">
+<img src="../images/kafka/figura_13.svg" alt="Figura 13: Recorrido de una transacción comercial" width="760">
 
 1. Se produce el acontecimiento.
 
@@ -940,7 +940,7 @@ Por ejemplo, el tópico `ventas` podría estar dividido en tres particiones.
 
 Figura 14. Tópico `ventas` organizado en tres particiones
 
-<img src="kafka_figuras/figura_14.svg" alt="Figura 14: Tópico `ventas` organizado en tres particiones" width="760">
+<img src="../images/kafka/figura_14.svg" alt="Figura 14: Tópico `ventas` organizado en tres particiones" width="760">
 
 Representación simplificada. Los eventos de una partición mantienen su propio orden; no existe necesariamente un orden global entre todas las particiones.
 
@@ -995,7 +995,7 @@ Esto permite conservar el orden de los eventos asociados a esa sucursal dentro d
 
 Figura 15. Distribución ilustrativa mediante claves
 
-<img src="kafka_figuras/figura_15.svg" alt="Figura 15: Distribución ilustrativa mediante claves" width="760">
+<img src="../images/kafka/figura_15.svg" alt="Figura 15: Distribución ilustrativa mediante claves" width="760">
 
 No debemos interpretar que Kafka asigna automáticamente una partición distinta a cada sucursal. Diferentes claves pueden terminar en una misma partición, y la distribución depende de la estrategia de particionamiento utilizada.
 
@@ -1025,7 +1025,7 @@ Por lo tanto, un offset no identifica por sí solo un evento dentro de todo Kafk
 
 Figura 16. Offsets dentro de una partición
 
-<img src="kafka_figuras/figura_16.svg" alt="Figura 16: Offsets dentro de una partición" width="760">
+<img src="../images/kafka/figura_16.svg" alt="Figura 16: Offsets dentro de una partición" width="760">
 
 #### ¿Por qué son importantes los offsets?
 
@@ -1060,7 +1060,7 @@ La réplica líder es responsable de atender las operaciones ordinarias de lectu
 
 Figura 17. Replicación de una partición entre tres brokers
 
-<img src="kafka_figuras/figura_17.svg" alt="Figura 17: Replicación de una partición entre tres brokers" width="760">
+<img src="../images/kafka/figura_17.svg" alt="Figura 17: Replicación de una partición entre tres brokers" width="760">
 
 Ejemplo con factor de replicación 3. La cantidad de réplicas debe ser compatible con los brokers disponibles.
 
@@ -1108,7 +1108,7 @@ Kafka distribuye las particiones del tópico entre los miembros del grupo, de mo
 
 Figura 18. Distribución de particiones dentro de un grupo de consumidores
 
-<img src="kafka_figuras/figura_18.svg" alt="Figura 18: Distribución de particiones dentro de un grupo de consumidores" width="760">
+<img src="../images/kafka/figura_18.svg" alt="Figura 18: Distribución de particiones dentro de un grupo de consumidores" width="760">
 
 Ejemplo con tres particiones y tres consumidores pertenecientes al mismo grupo.
 
@@ -1149,7 +1149,7 @@ Cada grupo mantiene su propia posición de consumo y puede procesar los eventos 
 
 Figura 19. Diferentes grupos consumiendo un mismo tópico
 
-<img src="kafka_figuras/figura_19.svg" alt="Figura 19: Diferentes grupos consumiendo un mismo tópico" width="760">
+<img src="../images/kafka/figura_19.svg" alt="Figura 19: Diferentes grupos consumiendo un mismo tópico" width="760">
 
 Esto representa una diferencia importante respecto de distribuir el trabajo entre consumidores de un mismo grupo.
 
@@ -1193,7 +1193,7 @@ El lag representa el retraso del consumidor respecto de los registros disponible
 
 Figura 20. Ejemplo conceptual de retraso de consumo
 
-<img src="kafka_figuras/figura_20.svg" alt="Figura 20: Ejemplo conceptual de retraso de consumo" width="760">
+<img src="../images/kafka/figura_20.svg" alt="Figura 20: Ejemplo conceptual de retraso de consumo" width="760">
 
 El consumer lag es especialmente importante en arquitecturas de procesamiento Near Real-Time.
 
@@ -1312,7 +1312,7 @@ Este enfoque es el que hemos utilizado principalmente durante las semanas anteri
 
 Figura 21. Procesamiento batch de transacciones comerciales
 
-<img src="kafka_figuras/figura_21.svg" alt="Figura 21: Procesamiento batch de transacciones comerciales" width="760">
+<img src="../images/kafka/figura_21.svg" alt="Figura 21: Procesamiento batch de transacciones comerciales" width="760">
 
 Supongamos que el sistema comercial genera un archivo con 100.000 transacciones.
 
@@ -1350,7 +1350,7 @@ Una implementación NRT podría funcionar de la siguiente manera:
 
 Figura 22. Ejemplo de una arquitectura Near Real-Time
 
-<img src="kafka_figuras/figura_22.svg" alt="Figura 22: Ejemplo de una arquitectura Near Real-Time" width="760">
+<img src="../images/kafka/figura_22.svg" alt="Figura 22: Ejemplo de una arquitectura Near Real-Time" width="760">
 
 Los diez segundos son una frecuencia ilustrativa de consulta, no una garantía de latencia total.
 
@@ -1424,7 +1424,7 @@ Esta segunda estrategia se denomina microbatch.
 
 Figura 23. Procesamiento continuo y mediante microbatches
 
-<img src="kafka_figuras/figura_23.svg" alt="Figura 23: Procesamiento continuo y mediante microbatches" width="760">
+<img src="../images/kafka/figura_23.svg" alt="Figura 23: Procesamiento continuo y mediante microbatches" width="760">
 
 Este concepto resulta especialmente relevante porque ya conocemos Apache Spark.
 
@@ -1452,7 +1452,7 @@ Posteriormente, los resultados podrían almacenarse en un repositorio o enviarse
 
 Figura 24. Integración conceptual de Kafka y Spark
 
-<img src="kafka_figuras/figura_24.svg" alt="Figura 24: Integración conceptual de Kafka y Spark" width="760">
+<img src="../images/kafka/figura_24.svg" alt="Figura 24: Integración conceptual de Kafka y Spark" width="760">
 
 Arquitectura conceptual; la conexión concreta con Spark depende de la versión y de las bibliotecas disponibles.
 
@@ -1575,7 +1575,7 @@ Kafka puede cumplir esa función dentro del ecosistema Big Data.
 
 Figura 25. Evolución de una arquitectura Big Data hacia la incorporación de eventos
 
-<img src="kafka_figuras/figura_25.svg" alt="Figura 25: Evolución de una arquitectura Big Data hacia la incorporación de eventos" width="760">
+<img src="../images/kafka/figura_25.svg" alt="Figura 25: Evolución de una arquitectura Big Data hacia la incorporación de eventos" width="760">
 
 Ambas arquitecturas pueden coexistir. Kafka incorpora una etapa de transmisión de eventos, mientras Spark, HDFS y Hive mantienen sus funciones de procesamiento, almacenamiento y consulta.
 
@@ -1636,7 +1636,7 @@ Kafka puede participar en una etapa anterior de esa arquitectura, recibiendo los
 
 Figura 26. Kafka como fuente de datos para análisis históricos
 
-<img src="kafka_figuras/figura_26.svg" alt="Figura 26: Kafka como fuente de datos para análisis históricos" width="760">
+<img src="../images/kafka/figura_26.svg" alt="Figura 26: Kafka como fuente de datos para análisis históricos" width="760">
 
 En este escenario, Kafka facilita la disponibilidad de los eventos, mientras Hive proporciona capacidades de consulta sobre los datos almacenados.
 
@@ -1718,7 +1718,7 @@ Ese componente podría ser una aplicación Python.
 
 Figura 27. Integración entre una API REST y Kafka
 
-<img src="kafka_figuras/figura_27.svg" alt="Figura 27: Integración entre una API REST y Kafka" width="760">
+<img src="../images/kafka/figura_27.svg" alt="Figura 27: Integración entre una API REST y Kafka" width="760">
 
 La aplicación Python puede utilizar una biblioteca HTTP para consultar la API y un cliente Kafka para publicar los eventos.
 
@@ -1758,7 +1758,7 @@ Por ejemplo, podríamos utilizar NiFi para consultar una API REST, transformar s
 
 Figura 28. Integración conceptual mediante Apache NiFi
 
-<img src="kafka_figuras/figura_28.svg" alt="Figura 28: Integración conceptual mediante Apache NiFi" width="760">
+<img src="../images/kafka/figura_28.svg" alt="Figura 28: Integración conceptual mediante Apache NiFi" width="760">
 
 Esta alternativa resulta interesante porque permite desarrollar integraciones mediante una interfaz visual.
 
@@ -1784,7 +1784,7 @@ Un sink connector consume registros desde Kafka y los envía hacia un sistema de
 
 Figura 29. Funciones de Kafka Connect
 
-<img src="kafka_figuras/figura_29.svg" alt="Figura 29: Funciones de Kafka Connect" width="760">
+<img src="../images/kafka/figura_29.svg" alt="Figura 29: Funciones de Kafka Connect" width="760">
 
 Por ejemplo, una organización podría utilizar un conector de origen para incorporar registros desde una base de datos y un conector de destino para almacenarlos en otro sistema.
 
@@ -1832,7 +1832,7 @@ Una arquitectura conceptual podría incluir las siguientes etapas:
 
 Figura 30. Arquitectura integrada de adquisición, procesamiento y almacenamiento
 
-<img src="kafka_figuras/figura_30.svg" alt="Figura 30: Arquitectura integrada de adquisición, procesamiento y almacenamiento" width="760">
+<img src="../images/kafka/figura_30.svg" alt="Figura 30: Arquitectura integrada de adquisición, procesamiento y almacenamiento" width="760">
 
 Arquitectura conceptual de referencia. Las integraciones representadas deben implementarse y validarse; no corresponden necesariamente a servicios ya conectados en nuestro laboratorio.
 
@@ -1931,7 +1931,7 @@ Distintos consumidores pueden utilizar estos eventos de manera independiente.
 
 Figura 31. Arquitectura de eventos para transacciones comerciales
 
-<img src="kafka_figuras/figura_31.svg" alt="Figura 31: Arquitectura de eventos para transacciones comerciales" width="760">
+<img src="../images/kafka/figura_31.svg" alt="Figura 31: Arquitectura de eventos para transacciones comerciales" width="760">
 
 Un consumidor puede alimentar un sistema de indicadores operacionales, otro puede identificar patrones inusuales y un tercero puede preparar los registros para su almacenamiento histórico.
 
@@ -1979,7 +1979,7 @@ Un consumidor puede analizar los valores y generar alertas, mientras otro conser
 
 Figura 32. Flujo de información desde sensores IoT
 
-<img src="kafka_figuras/figura_32.svg" alt="Figura 32: Flujo de información desde sensores IoT" width="760">
+<img src="../images/kafka/figura_32.svg" alt="Figura 32: Flujo de información desde sensores IoT" width="760">
 
 En este escenario, Kafka facilita la recepción y distribución de grandes cantidades de mediciones.
 
@@ -2053,7 +2053,7 @@ Kafka puede actuar como plataforma intermedia para recibir registros desde múlt
 
 Figura 33. Centralización de registros de aplicaciones
 
-<img src="kafka_figuras/figura_33.svg" alt="Figura 33: Centralización de registros de aplicaciones" width="760">
+<img src="../images/kafka/figura_33.svg" alt="Figura 33: Centralización de registros de aplicaciones" width="760">
 
 Esta arquitectura permite que los registros de diferentes aplicaciones estén disponibles para múltiples consumidores.
 
@@ -2093,7 +2093,7 @@ Otro sistema puede conservar la información para análisis comercial.
 
 Figura 34. Comunicación entre servicios mediante eventos
 
-<img src="kafka_figuras/figura_34.svg" alt="Figura 34: Comunicación entre servicios mediante eventos" width="760">
+<img src="../images/kafka/figura_34.svg" alt="Figura 34: Comunicación entre servicios mediante eventos" width="760">
 
 Este enfoque se relaciona con las arquitecturas orientadas a eventos (Event-Driven Architecture, EDA).
 
@@ -2166,7 +2166,7 @@ Posteriormente, estudiaremos cómo integrar esos eventos con Spark Structured St
 
 Figura 35. Arquitectura de referencia para la segunda parte del curso
 
-<img src="kafka_figuras/figura_35.svg" alt="Figura 35: Arquitectura de referencia para la segunda parte del curso" width="760">
+<img src="../images/kafka/figura_35.svg" alt="Figura 35: Arquitectura de referencia para la segunda parte del curso" width="760">
 
 Flujo conceptual que servirá como referencia para comprender las implementaciones posteriores.
 
@@ -2226,7 +2226,7 @@ El entorno docente se define en el repositorio [juliopez/Hadoop](https://github.
 
 Kafka utiliza el servicio `kafka` y ZooKeeper el servicio `zookeeper`. Nuestra instalación educativa corresponde a un broker único coordinado mediante ZooKeeper.
 
-<img src="kafka_figuras/figura_36.svg" alt="Figura 36. Kafka y ZooKeeper dentro del entorno Docker" width="760">
+<img src="../images/kafka/figura_36.svg" alt="Figura 36. Kafka y ZooKeeper dentro del entorno Docker" width="760">
 
 *Figura 36. Kafka y ZooKeeper dentro del entorno Docker del curso. Esquema conceptual: no representa integración automática con los otros servicios.*
 
@@ -2341,7 +2341,7 @@ No todos los problemas de conexión se originan en el broker. En Docker, `localh
 
 #### 2.1.10. Secuencia de verificación recomendada
 
-<img src="kafka_figuras/figura_37.svg" alt="Figura 37. Secuencia de verificación del entorno Kafka" width="760">
+<img src="../images/kafka/figura_37.svg" alt="Figura 37. Secuencia de verificación del entorno Kafka" width="760">
 
 *Figura 37. Secuencia de verificación del entorno Kafka.*
 
@@ -2379,7 +2379,7 @@ Un tópico es una categoría identificada mediante un nombre, en la cual los pro
 
 Un tópico no es simplemente una carpeta que contiene archivos: Kafka administra sus registros mediante particiones, offsets y políticas de conservación. Un mismo tópico puede recibir eventos de múltiples productores y ser leído por diferentes aplicaciones consumidoras.
 
-<img src="kafka_figuras/figura_38.svg" alt="Figura 38. Organización de eventos comerciales mediante tópicos Kafka" width="760">
+<img src="../images/kafka/figura_38.svg" alt="Figura 38. Organización de eventos comerciales mediante tópicos Kafka" width="760">
 
 *Figura 38. Organización de eventos comerciales mediante tópicos Kafka.*
 
@@ -2387,7 +2387,7 @@ Un tópico no es simplemente una carpeta que contiene archivos: Kafka administra
 
 Kafka almacena los eventos de cada tópico en una o varias **particiones (*partitions*)**. Cada partición es un registro ordenado y de solo anexado (*append-only log*). Supongamos que `ventas` dispone de tres particiones. Los eventos se distribuyen entre ellas según la configuración y el comportamiento del productor.
 
-<img src="kafka_figuras/figura_39.svg" alt="Figura 39. Tópico ventas dividido en tres particiones" width="760">
+<img src="../images/kafka/figura_39.svg" alt="Figura 39. Tópico ventas dividido en tres particiones" width="760">
 
 *Figura 39. Tópico `ventas` dividido en tres particiones.*
 
@@ -2450,7 +2450,7 @@ La descripción permite consultar cantidad de particiones, factor de replicació
 
 Cada partición dispone de una réplica líder y puede disponer de réplicas adicionales. El líder atiende las escrituras y lecturas ordinarias; las réplicas seguidoras mantienen copias sincronizadas del registro.
 
-<img src="kafka_figuras/figura_40.svg" alt="Figura 40. Partición sin redundancia frente a partición replicada" width="760">
+<img src="../images/kafka/figura_40.svg" alt="Figura 40. Partición sin redundancia frente a partición replicada" width="760">
 
 *Figura 40. Diferencia entre una partición sin redundancia y una partición replicada.*
 
@@ -2484,7 +2484,7 @@ Separar `ventas`, `pagos` e `inventario` facilita la delimitación de responsabi
 | Conservación | ¿Durante cuánto tiempo se requieren los datos? |
 | Disponibilidad | ¿Qué tolerancia a fallos se necesita? |
 
-<img src="kafka_figuras/figura_41.svg" alt="Figura 41. Decisiones de diseño de un tópico de transacciones" width="760">
+<img src="../images/kafka/figura_41.svg" alt="Figura 41. Decisiones de diseño de un tópico de transacciones" width="760">
 
 *Figura 41. Decisiones de diseño para un tópico de transacciones comerciales.*
 
@@ -2504,7 +2504,7 @@ Los tópicos organizan los eventos, pero necesitan aplicaciones capaces de gener
 
 El productor necesita una dirección inicial de conexión y el tópico de destino. No necesita conocer las aplicaciones que consumirán posteriormente los eventos: este desacoplamiento facilita incorporar nuevos consumidores.
 
-<img src="kafka_figuras/figura_42.svg" alt="Figura 42. Flujo de publicación de una transacción comercial" width="760">
+<img src="../images/kafka/figura_42.svg" alt="Figura 42. Flujo de publicación de una transacción comercial" width="760">
 
 *Figura 42. Flujo de publicación de una transacción comercial en Kafka.*
 
@@ -2605,7 +2605,7 @@ El programa crea un productor, serializa el objeto a JSON UTF-8, solicita el env
 
 La publicación puede ser asíncrona. Debemos distinguir entre solicitar el envío, transmitir el registro y obtener confirmación del broker. Que `send()` retorne no demuestra por sí solo almacenamiento exitoso.
 
-<img src="kafka_figuras/figura_43.svg" alt="Figura 43. Secuencia de publicación y confirmación" width="760">
+<img src="../images/kafka/figura_43.svg" alt="Figura 43. Secuencia de publicación y confirmación" width="760">
 
 *Figura 43. Secuencia simplificada de publicación y confirmación.*
 
@@ -2633,7 +2633,7 @@ La idempotencia evita determinados duplicados de reintentos dentro de sus garant
 
 El productor puede elegir una partición explícitamente, utilizar una clave o dejar que el cliente distribuya registros sin clave. Usar el identificador del cliente como clave puede preservar el orden de eventos de ese cliente dentro de una partición, mientras no cambien las condiciones relevantes del particionamiento.
 
-<img src="kafka_figuras/figura_44.svg" alt="Figura 44. Distribución de eventos mediante claves" width="760">
+<img src="../images/kafka/figura_44.svg" alt="Figura 44. Distribución de eventos mediante claves" width="760">
 
 *Figura 44. Distribución ilustrativa de eventos comerciales mediante claves.*
 
@@ -2643,7 +2643,7 @@ Una clave muy frecuente puede concentrar carga en una partición (*data skew*). 
 
 El productor puede agrupar registros destinados a una partición antes de enviarlos (*batching*). Entre los parámetros relacionados están `batch.size`, `linger.ms` y `compression.type`. Lotes mayores pueden reducir solicitudes y mejorar rendimiento, pero añadir espera puede incrementar latencia.
 
-<img src="kafka_figuras/figura_45.svg" alt="Figura 45. Publicación individual frente a agrupada" width="760">
+<img src="../images/kafka/figura_45.svg" alt="Figura 45. Publicación individual frente a agrupada" width="760">
 
 *Figura 45. Publicación individual frente a publicación agrupada.*
 
@@ -2683,7 +2683,7 @@ Un **consumidor (*consumer*)** es una aplicación que se suscribe a uno o varios
 
 Una empresa puede publicar ventas en Kafka y permitir que varias aplicaciones independientes las procesen.
 
-<img src="kafka_figuras/figura_46.svg" alt="Figura 46. Distribución de eventos hacia consumidores" width="760">
+<img src="../images/kafka/figura_46.svg" alt="Figura 46. Distribución de eventos hacia consumidores" width="760">
 
 *Figura 46. Distribución de eventos desde Kafka hacia distintos consumidores.*
 
@@ -2724,7 +2724,7 @@ Un **grupo de consumidores (*consumer group*)** es un conjunto de instancias que
 
 Dentro de un grupo, una partición se asigna normalmente a una sola instancia a la vez. Así se distribuye el trabajo sin que todas las instancias procesen los mismos registros de esa partición.
 
-<img src="kafka_figuras/figura_47.svg" alt="Figura 47. Tres particiones y tres consumidores" width="760">
+<img src="../images/kafka/figura_47.svg" alt="Figura 47. Tres particiones y tres consumidores" width="760">
 
 *Figura 47. Distribución ilustrativa de tres particiones entre tres consumidores del mismo grupo.*
 
@@ -2745,7 +2745,7 @@ Los consumidores de un grupo colaboran; **los grupos diferentes mantienen posici
 
 Por ejemplo, los grupos `indicadores`, `fraudes` e `historico` pueden leer el mismo tópico `ventas` y procesarlo con finalidades diferentes.
 
-<img src="kafka_figuras/figura_48.svg" alt="Figura 48. Grupos independientes" width="760">
+<img src="../images/kafka/figura_48.svg" alt="Figura 48. Grupos independientes" width="760">
 
 *Figura 48. Grupos independientes que consumen un mismo tópico.*
 
@@ -2755,7 +2755,7 @@ Un grupo puede procesar casi inmediatamente mientras otro mantiene retraso, sin 
 
 Cuando cambia la composición de un grupo, Kafka puede redistribuir particiones mediante un **rebalanceo (*rebalance*)**. Esto puede ocurrir cuando se incorpora un consumidor, otro deja de funcionar, alguien abandona el grupo, cambian particiones o se incumplen ciertos intervalos de actividad.
 
-<img src="kafka_figuras/figura_49.svg" alt="Figura 49. Rebalanceo de consumidores" width="760">
+<img src="../images/kafka/figura_49.svg" alt="Figura 49. Rebalanceo de consumidores" width="760">
 
 *Figura 49. Redistribución ilustrativa de particiones después de incorporar un consumidor.*
 
@@ -2848,7 +2848,7 @@ Si la siguiente posición del registro es 1000 y el grupo confirmó 850:
 Lag = 1000 - 850 = 150
 ```
 
-<img src="kafka_figuras/figura_50.svg" alt="Figura 50. Consumer lag" width="760">
+<img src="../images/kafka/figura_50.svg" alt="Figura 50. Consumer lag" width="760">
 
 *Figura 50. Representación conceptual del retraso de un consumidor.*
 
@@ -2906,7 +2906,7 @@ Un **evento** representa algo que ocurrió o un cambio de estado relevante para 
 
 Un **registro Kafka** es la representación técnica almacenada en una partición; puede contener clave, valor, marca temporal, cabeceras y metadatos. **Mensaje** suele designar la información transmitida entre productor y consumidor.
 
-<img src="kafka_figuras/figura_51.svg" alt="Figura 51. Transformación de evento a registro Kafka" width="760">
+<img src="../images/kafka/figura_51.svg" alt="Figura 51. Transformación de evento a registro Kafka" width="760">
 
 *Figura 51. Transformación de un evento de negocio en un registro Kafka.*
 
@@ -2960,7 +2960,7 @@ mensaje = json.dumps(venta).encode("utf-8")
 venta_recuperada = json.loads(mensaje.decode("utf-8"))
 ```
 
-<img src="kafka_figuras/figura_52.svg" alt="Figura 52. Serialización y deserialización de JSON" width="760">
+<img src="../images/kafka/figura_52.svg" alt="Figura 52. Serialización y deserialización de JSON" width="760">
 
 *Figura 52. Proceso de serialización y deserialización de un evento JSON.*
 
@@ -2985,7 +2985,7 @@ Una estrategia basada en la clave puede enviar los eventos de C-025 a la misma p
 | `C-025` | `V-1057` |
 | `C-103` | `V-1060` |
 
-<img src="kafka_figuras/figura_53.svg" alt="Figura 53. Clave e identificador de evento" width="760">
+<img src="../images/kafka/figura_53.svg" alt="Figura 53. Clave e identificador de evento" width="760">
 
 *Figura 53. Diferencia entre clave de particionamiento e identificador del evento.*
 
@@ -3013,7 +3013,7 @@ Debemos distinguir **tiempo del evento (*event time*)**, momento en que ocurrió
 | Evento publicado y recibido | 11:35:02 |
 | Procesamiento analítico | 11:35:07 |
 
-<img src="kafka_figuras/figura_54.svg" alt="Figura 54. Referencias temporales" width="760">
+<img src="../images/kafka/figura_54.svg" alt="Figura 54. Referencias temporales" width="760">
 
 *Figura 54. Diferencias entre tiempo del evento, incorporación y procesamiento.*
 
@@ -3158,7 +3158,7 @@ La integración puede organizarse en tres etapas:
 2. **Transformación:** validar, estructurar y serializar los datos.
 3. **Publicación:** enviar los registros a un tópico Kafka.
 
-<img src="kafka_figuras/figura_55.svg" alt="Figura 55. Arquitectura general de integración de fuentes externas con Kafka" width="760">
+<img src="../images/kafka/figura_55.svg" alt="Figura 55. Arquitectura general de integración de fuentes externas con Kafka" width="760">
 
 *Figura 55. Arquitectura general de integración de fuentes externas con Kafka.*
 
@@ -3243,7 +3243,7 @@ Dos enfoques son **polling**, que consulta periódicamente tablas, y **Change Da
 | Complejidad | Relativamente sencilla | Configuración especializada |
 | Cambios detectados | Según diseño de consulta | Puede capturar inserciones, actualizaciones y eliminaciones |
 
-<img src="kafka_figuras/figura_56.svg" alt="Figura 56. Consulta periódica y CDC" width="760">
+<img src="../images/kafka/figura_56.svg" alt="Figura 56. Consulta periódica y CDC" width="760">
 
 *Figura 56. Diferencia conceptual entre consulta periódica y CDC.*
 
@@ -3256,7 +3256,7 @@ Una venta puede pasar de pendiente a confirmada y anulada. Una consulta al estad
 - **Source connectors:** extraen información externa y la publican en Kafka.
 - **Sink connectors:** consumen registros Kafka y los entregan a sistemas externos.
 
-<img src="kafka_figuras/figura_57.svg" alt="Figura 57. Arquitectura conceptual de Kafka Connect" width="760">
+<img src="../images/kafka/figura_57.svg" alt="Figura 57. Arquitectura conceptual de Kafka Connect" width="760">
 
 *Figura 57. Arquitectura conceptual de Kafka Connect.*
 
@@ -3357,7 +3357,7 @@ Si una API devuelve las últimas cien ventas, consultarla cada minuto y publicar
 | Near Real-Time | Actualizaciones frecuentes con retraso acotado según diseño | Consulta API cada 30 segundos |
 | Streaming | Procesamiento continuo de eventos disponibles | Publicación desde sistema transaccional |
 
-<img src="kafka_figuras/figura_58.svg" alt="Figura 58. Modalidades de integración" width="760">
+<img src="../images/kafka/figura_58.svg" alt="Figura 58. Modalidades de integración" width="760">
 
 *Figura 58. Diferencias conceptuales entre batch, near real-time y streaming.*
 
@@ -3438,7 +3438,7 @@ Para no depender inicialmente de servicios externos, construiremos una API local
 
 La arquitectura contempla cuatro componentes: **API REST** (fuente JSON), **productor Python** (consulta, valida y publica), **broker Kafka** (almacena eventos en `ventas`) y **consumidor de verificación** (observa registros).
 
-<img src="kafka_figuras/figura_59.svg" alt="Figura 59. Arquitectura del productor Python integrado con API REST" width="760">
+<img src="../images/kafka/figura_59.svg" alt="Figura 59. Arquitectura del productor Python integrado con API REST" width="760">
 
 *Figura 59. Arquitectura del productor Python integrado con una API REST.*
 
@@ -3802,7 +3802,7 @@ export API_URL=http://127.0.0.1:5000/api/ventas
 5. Ejecutar productor desde otro terminal: `python productor.py`.
 6. Consumir registros para verificar recepción.
 
-<img src="kafka_figuras/figura_60.svg" alt="Figura 60. Secuencia operativa del productor" width="760">
+<img src="../images/kafka/figura_60.svg" alt="Figura 60. Secuencia operativa del productor" width="760">
 
 *Figura 60. Secuencia operativa de ejecución y verificación.*
 
@@ -3867,7 +3867,7 @@ El consumidor muestra registros disponibles y permanece esperando eventos nuevos
 
 Debemos distinguir: el productor **invoca el envío**; Kafka **confirma la publicación** según configuración; un consumidor **procesa posteriormente** el registro.
 
-<img src="kafka_figuras/figura_61.svg" alt="Figura 61. Envío, confirmación y procesamiento" width="760">
+<img src="../images/kafka/figura_61.svg" alt="Figura 61. Envío, confirmación y procesamiento" width="760">
 
 *Figura 61. Diferencia entre envío del productor, confirmación del broker y procesamiento del consumidor.*
 
@@ -3943,7 +3943,7 @@ Supongamos que una venta ocurre a las 11:35:00, está disponible en la API a las
 - **Tiempo de publicación:** incorporación a Kafka.
 - **Tiempo de procesamiento:** ejecución de la operación del consumidor.
 
-<img src="kafka_figuras/figura_62.svg" alt="Figura 62. Línea temporal del evento" width="760">
+<img src="../images/kafka/figura_62.svg" alt="Figura 62. Línea temporal del evento" width="760">
 
 *Figura 62. Línea temporal ilustrativa de un evento, no medida en el laboratorio.*
 
@@ -3968,7 +3968,7 @@ La arquitectura debe evaluar conjuntamente capacidad de procesamiento y oportuni
 
 Una forma sencilla de evolucionar el productor consiste en consultar la API cada treinta segundos. El ciclo será: consultar, identificar registros nuevos o modificados, validar, publicar, registrar el estado y esperar la siguiente ejecución.
 
-<img src="kafka_figuras/figura_63.svg" alt="Figura 63. Ciclo de consulta periódica" width="760">
+<img src="../images/kafka/figura_63.svg" alt="Figura 63. Ciclo de consulta periódica" width="760">
 
 *Figura 63. Ciclo conceptual de consulta periódica y publicación.*
 
@@ -4066,7 +4066,7 @@ Consideremos dos secuencias.
 
 **Guardar primero:** se registra la venta como procesada, pero falla la publicación. Al reiniciar, la venta se omite: **riesgo de pérdida**.
 
-<img src="kafka_figuras/figura_64.svg" alt="Figura 64. Riesgos del orden de operaciones" width="760">
+<img src="../images/kafka/figura_64.svg" alt="Figura 64. Riesgos del orden de operaciones" width="760">
 
 *Figura 64. Riesgos de duplicación o pérdida según el orden entre publicación y checkpoint.*
 
@@ -4113,7 +4113,7 @@ En producción se consideran máximos, *jitter* y políticas del proveedor. Los 
 
 **Backpressure** describe mecanismos para manejar una producción superior a la capacidad de una etapa posterior. Si un productor publica 5.000 eventos/s y un consumidor procesa 3.000, la diferencia es 2.000 eventos/s. En un minuto se acumularían aproximadamente 120.000 eventos, bajo tasas constantes.
 
-<img src="kafka_figuras/figura_65.svg" alt="Figura 65. Acumulación de eventos" width="760">
+<img src="../images/kafka/figura_65.svg" alt="Figura 65. Acumulación de eventos" width="760">
 
 *Figura 65. Ejemplo ilustrativo de producción superior al consumo.*
 
@@ -4154,7 +4154,7 @@ Un productor puede consultar cada treinta segundos y recibir siempre los mismos 
 
 La solución mejorada consulta una API, valida la respuesta, compara con estado persistido, publica registros nuevos o modificados y registra el progreso. También mantiene métricas, errores y resultados.
 
-<img src="kafka_figuras/figura_66.svg" alt="Figura 66. Arquitectura Near Real-Time con recuperación y monitoreo" width="760">
+<img src="../images/kafka/figura_66.svg" alt="Figura 66. Arquitectura Near Real-Time con recuperación y monitoreo" width="760">
 
 *Figura 66. Arquitectura conceptual de referencia; los componentes de recuperación y monitoreo requieren implementación específica.*
 
@@ -4222,7 +4222,7 @@ Esto significa que el motor organiza los registros disponibles en pequeños lote
 
 No debemos confundir este mecanismo con el procesamiento estrictamente individual e inmediato de cada evento.
 
-<img src="kafka_figuras/figura_67.svg" alt="Figura 67. Relación entre Kafka, Structured Streaming y los resultados analíticos" width="760">
+<img src="../images/kafka/figura_67.svg" alt="Figura 67. Relación entre Kafka, Structured Streaming y los resultados analíticos" width="760">
 
 *Figura 67. Kafka recibe eventos desde el productor y Spark ejecuta las transformaciones analíticas.*
 
@@ -4247,7 +4247,7 @@ Los lotes no necesariamente contienen la misma cantidad de eventos.
 
 Su composición depende de la disponibilidad de datos, del intervalo de activación, del progreso de la consulta y de otros parámetros de ejecución.
 
-<img src="kafka_figuras/figura_68.svg" alt="Figura 68. Procesamiento continuo mediante micro-batches" width="760">
+<img src="../images/kafka/figura_68.svg" alt="Figura 68. Procesamiento continuo mediante micro-batches" width="760">
 
 *Figura 68. Representación conceptual. Los tamaños de lote y su periodicidad dependen de la ejecución real.*
 
@@ -4310,7 +4310,7 @@ Kafka, por su parte, almacena los eventos en particiones.
 
 La lectura de un tópico permite que Spark organice tareas de procesamiento sobre los registros disponibles.
 
-<img src="kafka_figuras/figura_69.svg" alt="Figura 69. Relación conceptual entre particiones Kafka y ejecución distribuida Spark" width="760">
+<img src="../images/kafka/figura_69.svg" alt="Figura 69. Relación conceptual entre particiones Kafka y ejecución distribuida Spark" width="760">
 
 *Figura 69. Representación didáctica simplificada. La planificación real de tareas depende de Spark y de su configuración.*
 
@@ -4577,7 +4577,7 @@ ventas = eventos_estructurados.select(
 
 De esta manera, los eventos Kafka se transforman en registros tabulares.
 
-<img src="kafka_figuras/figura_70.svg" alt="Figura 70. Transformación de JSON a columnas estructuradas" width="760">
+<img src="../images/kafka/figura_70.svg" alt="Figura 70. Transformación de JSON a columnas estructuradas" width="760">
 
 *Figura 70. Conversión del valor binario Kafka en texto JSON y columnas de DataFrame mediante un esquema explícito.*
 
@@ -4836,7 +4836,7 @@ Tampoco significa que todos los registros que lleguen dentro de ese intervalo es
 
 El comportamiento depende de la operación y del avance del watermark.
 
-<img src="kafka_figuras/figura_71.svg" alt="Figura 71. Ventanas temporales y llegada tardía de eventos" width="760">
+<img src="../images/kafka/figura_71.svg" alt="Figura 71. Ventanas temporales y llegada tardía de eventos" width="760">
 
 *Figura 71. La figura ilustra la llegada tardía; el comportamiento de descarte depende del watermark y de la consulta.*
 
@@ -4996,7 +4996,7 @@ Posteriormente, Spark Structured Streaming consume esos registros, interpreta su
 
 Finalmente, los resultados se entregan a un destino de procesamiento o visualización.
 
-<img src="kafka_figuras/figura_72.svg" alt="Figura 72. Arquitectura integral y puntos de verificación" width="760">
+<img src="../images/kafka/figura_72.svg" alt="Figura 72. Arquitectura integral y puntos de verificación" width="760">
 
 *Figura 72. Los puntos de control permiten localizar errores por etapa: fuente HTTP, publicación, broker y procesamiento analítico.*
 
@@ -5115,7 +5115,7 @@ En nuestro laboratorio hemos utilizado el puerto `9092` y existe una referencia 
 
 Sin embargo, debemos verificar la configuración efectiva antes de asumir que esa dirección continúa siendo accesible.
 
-<img src="kafka_figuras/figura_73.svg" alt="Figura 73. Conectividad inicial y listeners anunciados por Kafka" width="760">
+<img src="../images/kafka/figura_73.svg" alt="Figura 73. Conectividad inicial y listeners anunciados por Kafka" width="760">
 
 *Figura 73. La conectividad inicial al bootstrap server no basta si el cliente no puede alcanzar las direcciones anunciadas por el broker.*
 
@@ -5633,7 +5633,7 @@ En cambio, un campo descriptivo opcional ausente podría no impedir el procesami
 
 Una práctica habitual consiste en separar los eventos válidos de aquellos que requieren revisión.
 
-<img src="kafka_figuras/figura_74.svg" alt="Figura 74. Tratamiento conceptual de eventos válidos e inválidos" width="760">
+<img src="../images/kafka/figura_74.svg" alt="Figura 74. Tratamiento conceptual de eventos válidos e inválidos" width="760">
 
 *Figura 74. Validación y separación conceptual de eventos válidos e inválidos.*
 
@@ -5671,7 +5671,7 @@ La recuperación debe diseñarse considerando el flujo completo.
 
 Con los conceptos anteriores podemos establecer una metodología ordenada para investigar problemas.
 
-<img src="kafka_figuras/figura_75.svg" alt="Figura 75. Procedimiento de diagnóstico de la arquitectura Kafka–Spark" width="760">
+<img src="../images/kafka/figura_75.svg" alt="Figura 75. Procedimiento de diagnóstico de la arquitectura Kafka–Spark" width="760">
 
 *Figura 75. Secuencia recomendada de verificación desde infraestructura hasta resultados analíticos.*
 

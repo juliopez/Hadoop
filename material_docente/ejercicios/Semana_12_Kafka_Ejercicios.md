@@ -4,8 +4,6 @@
 
 ## Propósito
 
-**Aprovechar una instalación existente de Hadoop/Spark, cuando esté disponible,** para habilitar únicamente los componentes adicionales requeridos por Kafka y la integración con Spark. Preparar y verificar el entorno necesario para realizar, sin interrupciones por dependencias, la [Guía práctica 1 — Kafka](Semana_12_Kafka_Ejercicios.md) y la [Guía práctica 2 — USGS, Kafka y Spark](Semana_14_Kafka_Ejercicios.md).
-
 **Esta guía se realiza antes de comenzar las prácticas.** No requiere repetir los ejercicios anteriores de HDFS, Hive o Spark ni reinstalar sus servicios. Su producto es la habilitación de Kafka, sus dependencias y una lista de comprobación completada.
 
 **Punto de partida:** se recomienda utilizar una instalación existente de la infraestructura del repositorio. No es necesario crear una nueva máquina ni reconstruir Hadoop o Spark cuando estos servicios ya funcionan. Comprobar primero los contenedores disponibles. Los nombres `kafka` y `spark-master` corresponden al despliegue de referencia; adaptarlos si la instalación utiliza otros nombres.
@@ -275,7 +273,7 @@ Marcar cada condición:
 
 Una vez completada esta preparación, desarrollar en orden:
 
-1. [Guía práctica 1 — Publicación y consumo de eventos con Apache Kafka](Semana_12_Kafka_Ejercicios.md).
+1. [Guía práctica 1 — Publicación y consumo de eventos con Apache Kafka](Semana_13_Kafka_Ejercicios.md).
 2. [Guía práctica 2 — Procesamiento Near Real-Time de sismos con USGS, Kafka y Spark](Semana_14_Kafka_Ejercicios.md).
 
 **Alcance:** la guía habilita Kafka y su integración con una instalación existente de Spark. Los comandos Docker describen el despliegue de referencia; deben adaptarse cuando los servicios se ejecutan de forma nativa o con otra configuración. Kafka y ZooKeeper están definidos en el Compose del repositorio; la preparación consiste en comprobarlos y resolver la conectividad, no en crear un clúster nuevo. No se requiere volver a desplegar HDFS, Hive ni Spark.
