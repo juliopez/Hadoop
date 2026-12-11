@@ -5,4 +5,4 @@ Imágenes y diagramas compartidos por teoría, ejercicios y guías, organizados 
 - [HDFS](hdfs/): imágenes de almacenamiento y transferencia de archivos.
 - [Kafka](kafka/): figuras SVG del material teórico.
 
-Las imágenes del libro permanecen en `../libro/images/`. Al mover recursos, actualizar sus referencias relativas.
+Las imágenes correspondientes al libro se encuentran en su [propio directorio de recursos gráficos](../libro/images/).
