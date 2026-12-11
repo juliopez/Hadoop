@@ -2,7 +2,7 @@
 
 ## Material académico
 
-[![Portada del libro](material_docente/libro/images/portada/Portada_Fundamentos_Big_Data.png)](https://juliopez.github.io/Hadoop/libro.html)
+<a href="https://juliopez.github.io/Hadoop/libro.html"><img src="material_docente/libro/images/portada/Portada_Fundamentos_Big_Data.png" alt="Portada del libro" width="240"></a>
 
 [Portal educativo](https://juliopez.github.io/Hadoop/) · [Libro](material_docente/libro/) · [Teoría](material_docente/teoria/) · [Presentaciones](material_docente/presentaciones/) · [Ejercicios](material_docente/ejercicios/) · [Guías](material_docente/guias/) · [Simuladores](https://juliopez.github.io/Hadoop/simuladores.html)
 
